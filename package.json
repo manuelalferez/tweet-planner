@@ -21,7 +21,8 @@
     "build": "react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject",
-    "prod": "react-scripts build && react-scripts start"
+    "prod": "react-scripts build && react-scripts start",
+    "deploy": "react-scripts build && wrangler deploy"
   },
   "eslintConfig": {
     "extends": [
@@ -42,6 +43,7 @@
     ]
   },
   "devDependencies": {
-    "@types/uuid": "^10.0.0"
+    "@types/uuid": "^10.0.0",
+    "wrangler": "^4.169.1"
   }
 }
