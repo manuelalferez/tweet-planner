@@ -34,6 +34,23 @@ This is a vanilla JavaScript application using:
 - Modern ES6+ JavaScript
 - Heroicons for icons
 
+## Deployment
+
+The app is a static React build served by Cloudflare Workers static assets at
+[tweet-planner.manuelalferez.com](https://tweet-planner.manuelalferez.com) (config in `wrangler.jsonc`).
+
+Every push to `main` builds and deploys through GitHub Actions
+(`.github/workflows/deploy.yml`, secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`).
+
+To deploy by hand:
+
+```bash
+npm ci
+CLOUDFLARE_ACCOUNT_ID=ac40328696a5541f4af4d29417fe6542 npm run deploy
+```
+
+No API keys are needed: tweets are stored in the browser (IndexedDB) and "Tweet Now" opens X's tweet intent.
+
 ## License
 
 This project is licensed under the Creative Commons Attribution-NonCommercial 4.0 International License - see the [LICENSE](LICENSE) file for details.

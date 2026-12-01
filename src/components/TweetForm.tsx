@@ -6,7 +6,7 @@ import { ImageDropzone } from "./ImageDropzone";
 
 export const TweetForm: React.FC = () => {
   const [text, setText] = useState("");
-  const [image, setImage] = useState<File | null>(null);
+  const [, setImage] = useState<File | null>(null);
   const [imagePreview, setImagePreview] = useState<string | null>(null);
   const { addTweet } = useTweets();
   const dateRef = useRef<HTMLSelectElement>(null);

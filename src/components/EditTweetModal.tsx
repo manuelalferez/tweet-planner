@@ -38,7 +38,7 @@ export const EditTweetModal: React.FC<EditTweetModalProps> = ({
   onClose,
 }) => {
   const [text, setText] = useState(tweet.text);
-  const [image, setImage] = useState<File | null>(null);
+  const [, setImage] = useState<File | null>(null);
   const [imagePreview, setImagePreview] = useState<string | null>(tweet.image);
   const { updateTweet } = useTweets();
   const dateRef = useRef<HTMLSelectElement>(null);

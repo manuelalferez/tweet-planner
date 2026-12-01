@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "tweet-planner",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./build",
+    "not_found_handling": "single-page-application"
+  },
+  "routes": [
+    { "pattern": "tweet-planner.manuelalferez.com", "custom_domain": true }
+  ],
+  "workers_dev": false
+}
